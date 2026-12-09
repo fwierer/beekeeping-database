@@ -1,10 +1,10 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="qv0D5soQw0ckQh1YkzSL">
-    <mxGraphModel dx="2199" dy="1068" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1600" pageHeight="1400" math="0" shadow="0">
+    <mxGraphModel dx="2255" dy="1101" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1600" pageHeight="1400" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="e_imker" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=0;" value="Imker" vertex="1">
+        <mxCell id="e_imker" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=0;fillColor=#fad7ac;strokeColor=#b46504;" value="Imker" vertex="1">
           <mxGeometry height="70" width="130" x="-160" y="225" as="geometry" />
         </mxCell>
         <mxCell id="dot_101" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=light-dark(#000000,#FFFFFF);" value="" vertex="1">
@@ -64,7 +64,7 @@
         <mxCell id="isa_wart" parent="1" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.arrow;dy=0.6;dx=22;direction=north;notch=0;fillColor=light-dark(#FFFFFF,#121212);" value="" vertex="1">
           <mxGeometry height="135" width="30" x="-110" y="295" as="geometry" />
         </mxCell>
-        <mxCell id="e_wart" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=0;" value="GesundheitsWart" vertex="1">
+        <mxCell id="e_wart" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=0;fillColor=#fad7ac;strokeColor=#b46504;" value="GesundheitsWart" vertex="1">
           <mxGeometry height="60" width="130" x="-160" y="430" as="geometry" />
         </mxCell>
         <mxCell id="dot_119" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=light-dark(#FFFFFF,#121212);" value="" vertex="1">
@@ -91,7 +91,7 @@
         <mxCell id="edg_imker_verantw" edge="1" parent="1" source="e_imker" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;exitX=1;exitY=0.3;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="r_verantw" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="e_stand" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=0;" value="BienenStand" vertex="1">
+        <mxCell id="e_stand" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=0;fillColor=#fad7ac;strokeColor=#b46504;" value="BienenStand" vertex="1">
           <mxGeometry height="70" width="140" x="590" y="225" as="geometry" />
         </mxCell>
         <mxCell id="edg_verantw_stand" edge="1" parent="1" source="r_verantw" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.3;entryDx=0;entryDy=0;" target="e_stand" value="">
@@ -203,7 +203,7 @@
         <mxCell id="edg_stand_befinden" edge="1" parent="1" source="e_stand" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="r_befinden" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="e_stock" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;BienenStock&lt;/span&gt;" vertex="1">
+        <mxCell id="e_stock" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fillColor=#fad7ac;strokeColor=#b46504;" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;BienenStock&lt;/span&gt;" vertex="1">
           <mxGeometry height="65" width="140" x="590" y="575" as="geometry" />
         </mxCell>
         <mxCell id="edg_befinden_stock" edge="1" parent="1" source="r_befinden" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="e_stock" value="">
@@ -251,10 +251,10 @@
         <mxCell id="gen_stock" parent="1" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.arrow;dy=0.6;dx=22;direction=north;notch=0;fillColor=light-dark(#000000,#FFFFFF);" value="" vertex="1">
           <mxGeometry height="90" width="30" x="645" y="640" as="geometry" />
         </mxCell>
-        <mxCell id="e_wirt" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=0;" value="WirtschaftsStock" vertex="1">
+        <mxCell id="e_wirt" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=0;fillColor=#fad7ac;strokeColor=#b46504;" value="WirtschaftsStock" vertex="1">
           <mxGeometry height="60" width="130" x="480" y="760" as="geometry" />
         </mxCell>
-        <mxCell id="e_ableger" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=0;" value="AblegerStock" vertex="1">
+        <mxCell id="e_ableger" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=0;fillColor=#fad7ac;strokeColor=#b46504;" value="AblegerStock" vertex="1">
           <mxGeometry height="60" width="130" x="705" y="760" as="geometry" />
         </mxCell>
         <mxCell id="edg_wirt_gen" edge="1" parent="1" source="e_wirt" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="gen_stock" value="">
@@ -313,7 +313,7 @@
         <mxCell id="edg_stock_hateine" edge="1" parent="1" source="e_stock" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="r_hateine" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="e_koenigin" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=0;" value="Königin" vertex="1">
+        <mxCell id="e_koenigin" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=0;fillColor=#fad7ac;strokeColor=#b46504;" value="Königin" vertex="1">
           <mxGeometry height="70" width="125" x="1110" y="565" as="geometry" />
         </mxCell>
         <mxCell id="edg_hateine_koenigin" edge="1" parent="1" source="r_hateine" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="e_koenigin" value="">
@@ -364,7 +364,7 @@
         <mxCell id="aedg_181" edge="1" parent="1" source="e_koenigin" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;exitX=1;exitY=0.84;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="dot_179" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="e_kontrolle" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=0;" value="Kontrolle" vertex="1">
+        <mxCell id="e_kontrolle" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=0;fillColor=#fad7ac;strokeColor=#b46504;" value="Kontrolle" vertex="1">
           <mxGeometry height="70" width="130" x="180" y="572" as="geometry" />
         </mxCell>
         <mxCell id="r_betrifft" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="betrifft" vertex="1">
@@ -427,7 +427,7 @@
         <mxCell id="edg_kontrolle_wendet" edge="1" parent="1" source="e_kontrolle" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="r_wendet" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="e_mittel" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=0;" value="Behandlungsmittel" vertex="1">
+        <mxCell id="e_mittel" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=0;fillColor=#fad7ac;strokeColor=#b46504;" value="Behandlungsmittel" vertex="1">
           <mxGeometry height="65" width="140" x="175" y="850" as="geometry" />
         </mxCell>
         <mxCell id="edg_wendet_mittel" edge="1" parent="1" source="r_wendet" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="e_mittel" value="">
@@ -484,7 +484,7 @@
         <mxCell id="edg_wirt_gewonnen" edge="1" parent="1" source="e_wirt" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="r_gewonnen" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="e_charge" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=0;" value="HonigCharge" vertex="1">
+        <mxCell id="e_charge" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=0;fillColor=#fad7ac;strokeColor=#b46504;" value="HonigCharge" vertex="1">
           <mxGeometry height="70" width="130" x="480" y="1030" as="geometry" />
         </mxCell>
         <mxCell id="edg_gewonnen_charge" edge="1" parent="1" source="r_gewonnen" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="e_charge" value="">
@@ -573,7 +573,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="pz4fsJzRGpM0K2y5_9b5-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=0;" value="Koordinaten" vertex="1">
+        <mxCell id="pz4fsJzRGpM0K2y5_9b5-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=0;fillColor=#fad7ac;strokeColor=#b46504;" value="Koordinaten" vertex="1">
           <mxGeometry height="39" width="75" x="778" y="228.5" as="geometry" />
         </mxCell>
       </root>

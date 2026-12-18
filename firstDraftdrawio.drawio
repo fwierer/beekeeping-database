@@ -163,14 +163,9 @@
         <mxCell id="iddot_stand" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=light-dark(#000000,#FFFFFF);" value="" vertex="1">
           <mxGeometry height="10" width="10" x="734" y="198" as="geometry" />
         </mxCell>
-        <mxCell id="edg_stand_koord" edge="1" parent="1" source="e_stand" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;exitX=1;exitY=0.33;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="jeJf27C6QhGiAA3EMD9R-1" value="">
+        <mxCell id="edg_stand_koord" edge="1" parent="1" source="e_stand" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;exitX=1;exitY=0.3;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="jeJf27C6QhGiAA3EMD9R-1" value="">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="778" y="248" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="jeJf27C6QhGiAA3EMD9R-11" connectable="0" parent="edg_stand_koord" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="1..1" vertex="1">
-          <mxGeometry relative="1" x="-0.2342" as="geometry">
-            <mxPoint as="offset" />
+            <mxPoint x="778" y="246" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="sdot_137" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=light-dark(#FFFFFF,#121212);" value="" vertex="1">
@@ -569,11 +564,8 @@
         <mxCell id="e_charge" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=0;fillColor=#fad7ac;strokeColor=#b46504;" value="HonigCharge" vertex="1">
           <mxGeometry height="70" width="130" x="480" y="1030" as="geometry" />
         </mxCell>
-        <mxCell id="edg_gewonnen_charge" edge="1" parent="1" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="e_charge" value="">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint x="545" y="962" as="sourcePoint" />
-            <mxPoint x="545" y="1032" as="targetPoint" />
-          </mxGeometry>
+        <mxCell id="edg_gewonnen_charge" edge="1" parent="1" source="r_gewonnen" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="e_charge" value="">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="jeJf27C6QhGiAA3EMD9R-27" connectable="0" parent="edg_gewonnen_charge" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="1..n" vertex="1">
           <mxGeometry relative="1" x="0.6471" as="geometry">
@@ -658,7 +650,7 @@
             <mxPoint x="-101.5" y="293" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="jeJf27C6QhGiAA3EMD9R-29" connectable="0" parent="edg_imker_erntet" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="1..1" vertex="1">
+        <mxCell id="jeJf27C6QhGiAA3EMD9R-29" connectable="0" parent="edg_imker_erntet" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="0..n" vertex="1">
           <mxGeometry relative="1" x="-0.8728" y="1" as="geometry">
             <mxPoint as="offset" />
           </mxGeometry>
@@ -676,7 +668,7 @@
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="jeJf27C6QhGiAA3EMD9R-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fad7ac;strokeColor=#b46504;" value="Koordinaten" vertex="1">
+        <mxCell id="jeJf27C6QhGiAA3EMD9R-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Koordinaten" vertex="1">
           <mxGeometry height="42" width="75" x="775" y="225" as="geometry" />
         </mxCell>
         <mxCell id="jeJf27C6QhGiAA3EMD9R-3" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="ist Anwesend" vertex="1">
